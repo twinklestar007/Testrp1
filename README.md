@@ -1,5 +1,7 @@
 # AI-Driven Hardware Lifecycle Management Dashboard
 
+This looks good , however unable to launch github pages yet.. Let's try !! however here i am just trying Forking in Github!!
+
 A comprehensive, dark-mode web application for tracking and forecasting IT hardware replacements, costs, and vendor comparisons across global operations.
 
 ![Hardware Lifecycle Dashboard](src/assets/hero-dashboard.jpg)
